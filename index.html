@@ -189,6 +189,14 @@
       background: #000;
     }
 
+    /* ===== 영상 캡션(설명) ===== */
+    .video-caption {
+      font-weight: 600;
+      margin: 0 0 6px;
+      font-size: 0.95em;
+      color: #333;
+    }
+
     /* ================= Location ================= */
     #location {
       background:
@@ -268,27 +276,9 @@
       .room-media { flex-direction: column; }
     }
 
-    /* ===== 주방 영상 높이 통일 (혹시 다른 곳에 common-videos 쓸 때 대비) ===== */
-    .common-videos video {
-      height: 260px;
-      object-fit: contain;
-      background: #000;
-    }
-
-    /* ===== 1층 안내 섹션 꾸미기 ===== */
+    /* ===== 1층 안내 섹션 문구 ===== */
     .firstfloor .room-info {
       padding-bottom: 8px;
-    }
-
-    .floor-block {
-      padding: 0 15px 20px;
-    }
-
-    .floor-title {
-      font-weight: 800;
-      margin: 5px 0 10px;
-      font-size: 1.05em;
-      color: #333;
     }
 
     .floor-note {
@@ -377,33 +367,29 @@
         </div>
       </div>
 
-      <!-- ✅ 1층 안내 (객실 안내 안에 추가) -->
+      <!-- ✅ 1층 안내 (객실 안내 안에 추가 / 영상만 3개 + 설명) -->
       <div class="room firstfloor">
         <div class="room-info">
           <h3>1층 객실 안내 (밝고 환한 1층)</h3>
           <div class="floor-note">
-           “1층은 어둡다?” 누리채·이룸채 1층은 채광 구조가 달라 낮에도 환합니다.
-            아래는 <strong>남향 / 북향</strong> 실제 사진·영상입니다.
+            <strong>“1층은 어둡다?”</strong> 누리채·이룸채 1층은 채광 구조가 달라 <strong>낮에도 환합니다.</strong>
           </div>
         </div>
 
-        <!-- 남향 -->
-        <div class="floor-block">
-          <div class="floor-title">☀️ 1~3호 앞에 한적한 공원이 있습니다</div>
-          <div class="room-media">
-            <!-- 🔁 파일명만 네 사진/영상으로 바꾸면 됩니다 -->
-            <img src="first_south.jpg" alt="지방자치인재개발원 숙소 누리채 이룸채 1층 남향 객실 사진">
-            <video src="first_south.mp4" controls playsinline preload="metadata" muted></video>
+        <div class="room-media">
+          <div>
+            <p class="video-caption">① 1층 1~3호 객실</p>
+            <video src="first_1.mp4" controls playsinline preload="metadata" muted></video>
           </div>
-        </div>
 
-        <!-- 북향 -->
-        <div class="floor-block">
-          <div class="floor-title">🌤️ 4~7호 예쁜 카페가 보입니다</div>
-          <div class="room-media">
-            <!-- 🔁 파일명만 네 사진/영상으로 바꾸면 됩니다 -->
-            <img src="first_north.jpg" alt="지방자치인재개발원 숙소 누리채 이룸채 1층 북향 객실 사진">
-            <video src="first_north.mp4" controls playsinline preload="metadata" muted></video>
+          <div>
+            <p class="video-caption">② 1층 4~7호 객실</p>
+            <video src="first_2.mp4" controls playsinline preload="metadata" muted></video>
+          </div>
+
+          <div>
+            <p class="video-caption">③ 1층 복도 & 거실</p>
+            <video src="first_3.mp4" controls playsinline preload="metadata" muted></video>
           </div>
         </div>
       </div>
