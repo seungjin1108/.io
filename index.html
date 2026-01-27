@@ -296,6 +296,24 @@
   max-width: 720px;   /* ← 여기 숫자로 조절 (680~800 추천) */
   margin: 0 auto;     /* 가운데 정렬 */
 }
+    /* ================= 1층 영상 전용 정렬/크기 ================= */
+
+/* 1층 영상(캡션 + 영상 묶음)을 가운데 정렬 + 가로폭 제한 */
+.firstfloor .room-media > div {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto 20px;
+}
+
+/* 묶음 안의 영상은 묶음 폭에 맞춤 */
+.firstfloor .room-media > div video {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: #000;
+  border-radius: 8px;
+}
+
 
   </style>
 </head>
