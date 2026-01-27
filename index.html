@@ -291,6 +291,11 @@
 .firstfloor .room-media {
   flex-direction: column;
 }
+    /* 1층 영상 가로 폭 줄이기 */
+.firstfloor .room-media video {
+  max-width: 720px;   /* ← 여기 숫자로 조절 (680~800 추천) */
+  margin: 0 auto;     /* 가운데 정렬 */
+}
 
   </style>
 </head>
